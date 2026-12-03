@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rightmark": {
+      "url": "https://mcp.rightmark.ai/mcp"
+    },
+    "rightmark-local-custody": {
+      "command": "npx",
+      "args": ["-y", "@rightmark/local-custody-mcp"]
+    }
+  }
+}
