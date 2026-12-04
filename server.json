@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.rightmark/mcp",
+  "title": "Rightmark",
+  "description": "Appraise private AI training datasets against 50 Price Index benchmarks across 12 families, browse active buyer Hot Data requests, and prepare anonymized licensing dossiers with zero raw data uploaded to chat.",
+  "websiteUrl": "https://rightmark.ai/connect-ai/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rightmark.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@rightmark/local-custody-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
